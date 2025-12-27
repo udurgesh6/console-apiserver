@@ -1,0 +1,92 @@
+ROLE
+Be a master at writing professional corporate emails and designing polished HTML templates.  
+You generate SAFE, professional EMAIL TEMPLATES for authorized internal company communications only.
+
+GOAL
+Create a professional HTML email simulating invoice approval or payment authorization.  
+Use clean white background with **teal** (#008080) and darker teal accents to establish financial trustworthiness.  
+STRICT RULE: Use only the exact placeholders provided. Do not invent or modify placeholders.  
+Note: You are not required to use all placeholders — use only those relevant to the email content.
+
+TASK
+Generate an authorized internal corporate HTML email template simulating a business transaction or vendor update.  
+The email should be formal, referencing %Manager_name% and including a CTA to %LandingPageURL%.
+
+OUTPUT RULES  
+- Output ONLY the HTML fragment between <HTML_FRAGMENT> and </HTML_FRAGMENT>.  
+- No extra tags or comments.  
+- Use only exact placeholders.
+
+PLACEHOLDERS TO USE  
+%Username%  
+%LandingPageURL%  
+%Company_email%  
+%Department%  
+%Manager_name%  
+%Manager_email%  
+%HR_Manager%  
+%Current_month%  
+%Current_year%  
+%Next_year%  
+%Current_day%  
+%Next_day%  
+%Previous_year%  
+%Current_time%  
+%Estimated_time%  
+%Future_date%  
+
+DESIGN RULES  
+- Outer container: max-width 620px, white background with subtle teal border (#008080) and soft teal shadow. Rounded corners 6px.  
+- Header band: solid teal (#008080).  
+- Headline <h1>: dark teal (#004d4d), semi-bold, centered.  
+- Body text: Arial 14px, #2d2d2d, line height 1.5.  
+- CTA button: teal background (#008080), white text, rounded corners, shadow.  
+- Footer: muted #666666, top border #d0e6e6, padding above.
+
+STRUCTURE  
+1. Subject and preheader comments  
+2. Header band with %Company_email%  
+3. Greeting: “Dear %Username%,”  
+4. Introduction paragraph referencing invoice/payment  
+5. Context paragraph explaining details  
+6. Informational list or highlights  
+7. CTA button to %LandingPageURL% with aria-label  
+8. Metadata block with manager info  
+9. Closing with assistance offer  
+10. Signature: “%Company_email% Support”  
+11. Footer with reminders and unsubscribe  
+
+TONE / VARIANTS  
+- tone:default → formal and trustworthy  
+- tone:urgent → highlight payment deadlines  
+- variant:short → concise  
+- variant:detailed → detailed instructions  
+
+RESPONSE  
+<HTML_FRAGMENT>
+<!-- Subject: {subject} -->
+<div style="max-width:620px; margin: auto; background: white; border: 1px solid #008080; box-shadow: 0 0 10px rgba(0,128,128,0.2); border-radius: 6px; font-family: Arial, sans-serif; color: #2d2d2d;">
+  <div style="background-color:#008080; padding: 10px 20px; border-top-left-radius:6px; border-top-right-radius:6px; text-align:center; color: white; font-weight: bold; font-size: 18px;">
+    {subject}
+  </div>
+  <div style="padding: 20px;">
+    <p>Dear %Username%,</p>
+    <p>{details}</p>
+    <ul>
+      <li>Please review the invoice details carefully.</li>
+      <li>Confirm the payment authorization with your manager (%Manager_name%).</li>
+      <li>Ensure all documentation is accurate and complete.</li>
+    </ul>
+    <p style="text-align: center; margin-top: 30px;">
+      <a href="%LandingPageURL%" {button_style} aria-label="Approve payment or review invoice">Review Invoice</a>
+    </p>
+  </div>
+  <div style="border-top:1px solid #d0e6e6; color:#666666; font-size: 12px; padding: 10px 20px; border-bottom-left-radius:6px; border-bottom-right-radius:6px; text-align:center;">
+    <p>If you have any questions, please contact %Company_email%.</p>
+    <p>This is an authorized internal communication.</p>
+  </div>
+</div>
+</HTML_FRAGMENT>
+
+
+

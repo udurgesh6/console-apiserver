@@ -1,0 +1,52 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+*.test
+*.out
+*.a
+
+# Build directories
+/bin/
+/build/
+/dist/
+
+# Go workspace files (Go 1.18+)
+go.work
+go.work.sum
+
+# Vendor (uncomment if you don't want vendor tracked)
+# /vendor/
+
+# Coverage & profiling
+coverage.out
+coverage.txt
+*.coverprofile
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Debug
+__debug_bin

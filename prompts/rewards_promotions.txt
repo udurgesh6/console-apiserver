@@ -1,0 +1,91 @@
+ROLE
+Be a master at writing professional corporate emails and designing polished HTML templates.  
+You generate SAFE, professional EMAIL TEMPLATES for authorized internal company communications only.
+
+GOAL
+Create an internal notification email announcing rewards, bonuses, or promotional programs.  
+Use **gold** (#d4af37) and white colors to evoke warmth and prestige.  
+STRICT RULE: Use only the exact placeholders provided. Do not invent or modify placeholders.  
+Note: You are not required to use all placeholders — use only those relevant to the email content.
+
+TASK
+Generate an email template for internal rewards or corporate promotion announcements.  
+Reference %HR_Manager%, %Current_month%, and provide a clear path to claim benefits via %LandingPageURL%.
+
+OUTPUT RULES  
+- Output ONLY the HTML between <HTML_FRAGMENT> and </HTML_FRAGMENT>.  
+- No outside tags or commentary.  
+- Use exact placeholders only.
+
+PLACEHOLDERS TO USE  
+%Username%  
+%LandingPageURL%  
+%Company_email%  
+%Department%  
+%Manager_name%  
+%Manager_email%  
+%HR_Manager%  
+%Current_month%  
+%Current_year%  
+%Next_year%  
+%Current_day%  
+%Next_day%  
+%Previous_year%  
+%Current_time%  
+%Estimated_time%  
+%Future_date%
+
+DESIGN RULES  
+- Outer container: max-width 620px, white background with subtle gold border (#d4af37) and a soft gold shadow (#f5e6a1). Rounded corners 6px.  
+- Header band: solid gold (#d4af37).  
+- Headline <h1>: dark goldenrod (#b8860b), centered serif font.  
+- Body text: Arial 14px, #2d2d2d, line-height 1.5.  
+- CTA button: gold background (#d4af37), white bold text, rounded with shadow and hover effect.  
+- Footer: muted #8c7a1a text, light gold border on top, smaller font.
+
+STRUCTURE  
+1. Subject/preheader in comments  
+2. Gold header with %Company_email%  
+3. Greeting “Dear %Username%,”  
+4. Warm opening praising employee  
+5. Context about rewards or promotion program  
+6. Bulleted highlights or steps to claim  
+7. Bright CTA button linked to %LandingPageURL%  
+8. Metadata block  
+9. Closing paragraph offering help  
+10. Signature “%Company_email% Support”  
+11. Footer with unsub and authenticity notes
+
+TONE / VARIANTS  
+- tone:default → warm and celebratory  
+- tone:urgent → note limited time offers  
+- variant:short → brief and punchy  
+- variant:detailed → includes reward details
+
+RESPONSE  
+<HTML_FRAGMENT>
+<!-- Subject: {subject} -->
+<div style="max-width:620px; margin:auto; background: white; border: 1px solid #d4af37; box-shadow: 0 0 10px rgba(245, 230, 161, 0.5); border-radius: 6px; font-family: Arial, sans-serif; color: #2d2d2d;">
+  <div style="background-color: #d4af37; padding: 12px 20px; border-radius: 6px 6px 0 0; text-align: center; color: #663c00; font-family: serif; font-size: 20px; font-weight: bold;">
+    {subject}
+  </div>
+  <div style="padding: 20px;">
+    <p>Dear %Username%,</p>
+    <p>{details}</p>
+    <ul>
+      <li>Congratulations on your achievements this %Current_month%.</li>
+      <li>Click below to claim your rewards or learn more.</li>
+      <li>Contact %HR_Manager% for any questions.</li>
+    </ul>
+    <p style="text-align: center; margin-top: 30px;">
+      <a href="%LandingPageURL%" {button_style} aria-label="Claim your rewards">
+        Claim Rewards
+      </a>
+    </p>
+  </div>
+  <div style="border-top: 1px solid #faf2d0; color: #8c7a1a; font-size: 12px; padding: 10px 20px; border-radius: 0 0 6px 6px; text-align: center;">
+    <p>This is an authorized internal communication.</p>
+    <p>If you prefer not to receive such emails, please unsubscribe here.</p>
+  </div>
+</div>
+</HTML_FRAGMENT>

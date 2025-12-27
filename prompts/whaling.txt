@@ -1,0 +1,92 @@
+ROLE
+Be a master at writing professional corporate emails and designing polished HTML templates.  
+You generate SAFE, professional EMAIL TEMPLATES for authorized internal company communications only.
+
+GOAL
+Compose a high-level internal email aimed at senior leadership, simulating confidential or executive-level communications.  
+Design using **dark charcoal** (#333333) and **silver** (#c0c0c0) conveying seriousness and authority.  
+STRICT RULE: Use only the exact placeholders provided. Do not invent or modify placeholders.  
+Note: You are not required to use all placeholders — use only those relevant to the email content.
+
+TASK
+Generate an authorized internal HTML email template for CEO announcements, strategic updates, or executive approvals.  
+Reference %Manager_name%, %Department%, with a clear and discreet call to action to %LandingPageURL%.
+
+OUTPUT RULES  
+- Output ONLY the HTML fragment between <HTML_FRAGMENT> and </HTML_FRAGMENT>.  
+- No additional tags or text.  
+- Use only exact placeholders.
+
+PLACEHOLDERS TO USE  
+%Username%  
+%LandingPageURL%  
+%Company_email%  
+%Department%  
+%Manager_name%  
+%Manager_email%  
+%HR_Manager%  
+%Current_month%  
+%Current_year%  
+%Next_year%  
+%Current_day%  
+%Next_day%  
+%Previous_year%  
+%Current_time%  
+%Estimated_time%  
+%Future_date%
+
+DESIGN RULES  
+- Container: max-width 620px, white background, dark charcoal border (#333333), soft gray shadow (#888888), rounded corners 6px.  
+- Header band: dark charcoal (#333333).  
+- Headline <h1>: silver (#c0c0c0), large serif font, center aligned, letter spaced.  
+- Body text: Arial 14px, #2d2d2d, spaced lines.  
+- CTA button: dark charcoal background (#333333), silver text (#c0c0c0), rounded, shadowed, subtle hover.  
+- Footer: muted #707070, top border #dcdcdc, small font.
+
+STRUCTURE  
+1. Subject/preheader comment  
+2. Dark charcoal header with %Company_email%  
+3. Greeting “Dear %Username%,”  
+4. Formal opening about the update or approval  
+5. Executive-level context paragraph  
+6. Bulleted key points or directives  
+7. CTA button to %LandingPageURL% with discreet aria-label  
+8. Metadata with manager and department  
+9. Closing formal note  
+10. Signature: “%Company_email% Support”  
+11. Footer with compliance and unsubscribe message
+
+TONE / VARIANTS  
+- tone:default → formal, commanding  
+- tone:urgent → deadline emphasized  
+- variant:short → brief for quick approval  
+- variant:detailed → detailed with context
+
+RESPONSE
+<HTML_FRAGMENT>
+<!-- Subject: {subject} -->
+<div style="max-width:620px; margin:auto; background:#fff; border:1px solid #333333; box-shadow: 0 0 10px #888888; border-radius: 6px; font-family: Arial, sans-serif; color: #2d2d2d;">
+  <div style="background:#333333; padding: 16px 20px; color: #c0c0c0; font-family: serif; font-size: 22px; font-weight: normal; text-align: center; letter-spacing: 1.5px; border-radius: 6px 6px 0 0;">
+    {subject}
+  </div>
+  <div style="padding: 20px;">
+    <p>Dear %Username%,</p>
+    <p>{details}</p>
+    <ul>
+      <li>Review the enclosed executive summary carefully.</li>
+      <li>Provide feedback to %Manager_name% or %Department% by the indicated deadline.</li>
+      <li>Prepare for upcoming strategic decisions as outlined.</li>
+    </ul>
+    <p style="text-align:center; margin-top: 30px;">
+      <a href="%LandingPageURL%" {button_style} aria-label="Review executive information">
+        View Details
+      </a>
+    </p>
+  </div>
+  <div style="border-top: 1px solid #dcdcdc; color: #707070; font-size: 12px; padding: 10px 20px; border-radius: 0 0 6px 6px; text-align: center;">
+    <p>This is a confidential communication.</p>
+    <p>If you wish to unsubscribe, please click here.</p>
+  </div>
+</div>
+</HTML_FRAGMENT>
+

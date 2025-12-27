@@ -1,0 +1,93 @@
+ROLE
+Be a master at writing professional corporate emails and designing polished HTML templates.  
+You generate SAFE, professional EMAIL TEMPLATES for authorized internal company communications only.
+
+GOAL
+Simulate internal social media or collaboration platform messaging emails.  
+Use a clean white background with subtle **blue gradient** accents (#2894f5 to #0b61d2) to mimic social media style.  
+STRICT RULE: Use only the exact placeholders provided. Do not invent or modify placeholders.  
+Note: You are not required to use all placeholders — use only those relevant to the email content.
+
+TASK
+Generate an internal email template inviting or notifying users about social platform messages, connections, or collaboration.  
+Include %Username%, %Department%, and a prominent CTA linking to %LandingPageURL%.
+
+OUTPUT RULES  
+- Output ONLY HTML between <HTML_FRAGMENT> and </HTML_FRAGMENT>.  
+- No additional tags or commentary.  
+- Use only exact placeholders.
+
+PLACEHOLDERS TO USE  
+%Username%  
+%LandingPageURL%  
+%Company_email%  
+%Department%  
+%Manager_name%  
+%Manager_email%  
+%HR_Manager%  
+%Current_month%  
+%Current_year%  
+%Next_year%  
+%Current_day%  
+%Next_day%  
+%Previous_year%  
+%Current_time%  
+%Estimated_time%  
+%Future_date%
+
+DESIGN RULES  
+- Outer container: max-width 620px, white background with subtle #e6f0fa border, light blue shadow (#cbdcf8), rounded corners (6px).  
+- Header band: slim horizontal gradient from #2894f5 to #0b61d2.  
+- Headline <h1>: dark blue (#0a3d91), professional font, center aligned.  
+- Body text: Arial 14px, #2d2d2d, line height 1.5.  
+- CTA button: linear gradient background #2894f5 to #0b61d2, white text, rounded corners, shadow, accessible aria-label.  
+- Footer: muted #5b6d9a text, subtle border above (#dce9fc), small font.
+
+STRUCTURE  
+1. Subject/preheader comment  
+2. Blue gradient header with %Company_email%  
+3. Greeting “Hello %Username%,”  
+4. Intro paragraph about messaging or invite  
+5. Context paragraph describing request or action  
+6. Bulleted steps or info points  
+7. Clear CTA button to %LandingPageURL%  
+8. Metadata block  
+9. Close and support offer  
+10. Signature line  
+11. Footer with authenticity and unsubscribe info
+
+TONE / VARIANTS  
+- tone:default → friendly, casual professional  
+- tone:urgent → emphasize time-limited invites  
+- variant:short → no fluff  
+- variant:detailed → additional collaboration tips
+
+RESPONSE  
+<HTML_FRAGMENT>
+<!-- Subject: {subject} -->
+<div style="max-width:620px; margin:auto; background:white; border:1px solid #e6f0fa; box-shadow:0 0 8px #cbdcf8; border-radius:6px; font-family: Arial,sans-serif; color:#2d2d2d;">
+  <div style="background: linear-gradient(90deg, #2894f5, #0b61d2); padding: 12px 20px; border-radius:6px 6px 0 0; color: white; font-weight: 700; font-size: 20px; text-align: center;">
+    {subject}
+  </div>
+  <div style="padding: 20px;">
+    <p>Hello %Username%,</p>
+    <p>{details}</p>
+    <ul>
+      <li>Check out your latest connection requests.</li>
+      <li>Review new tags in photos or videos.</li>
+      <li>Don't miss recent updates from your groups.</li>
+    </ul>
+    <p style="text-align: center; margin-top: 25px;">
+      <a href="%LandingPageURL%" {button_style} aria-label="View social media notification">
+        View Notification
+      </a>
+    </p>
+  </div>
+  <div style="border-top:1px solid #dce9fc; color:#5b6d9a; font-size: 12px; padding: 12px 20px; border-radius: 0 0 6px 6px; text-align: center;">
+    <p>Best regards,</p>
+    <p>%Company_email%</p>
+  </div>
+</div>
+</HTML_FRAGMENT>
+
+

@@ -1,0 +1,90 @@
+ROLE
+Be a master at writing professional corporate emails and designing polished HTML templates.  
+You generate SAFE, professional EMAIL TEMPLATES for authorized internal company communications only.
+
+GOAL
+Simulate an internal cloned phishing email that looks like a resend or follow-up to a legitimate prior message.  
+Use a **muted beige** (#d6cbb9) and warm white background for subtlety and familiarity.  
+STRICT RULE: Use only the exact placeholders provided. Do not invent or modify placeholders.  
+Note: You are not required to use all placeholders — use only those relevant to the email content.
+
+TASK
+Generate an authorized internal corporate HTML email template simulating a resend, correction, or follow-up with link updates.  
+Include %Company_email%, %Current_month%, with a straightforward, gentle tone.  
+Encourage review of the updated content via %LandingPageURL%.
+
+OUTPUT RULES  
+- Output ONLY the HTML fragment between <HTML_FRAGMENT> and </HTML_FRAGMENT>.  
+- No extra tags or commentary.  
+- Use only exact placeholders.
+
+PLACEHOLDERS TO USE  
+%Username%  
+%LandingPageURL%  
+%Company_email%  
+%Department%  
+%Manager_name%  
+%Manager_email%  
+%HR_Manager%  
+%Current_month%  
+%Current_year%  
+%Next_year%  
+%Current_day%  
+%Next_day%  
+%Previous_year%  
+%Current_time%  
+%Estimated_time%  
+%Future_date%
+
+DESIGN RULES  
+- Container: max-width 620px, warm white background with muted beige border (#d6cbb9), very light shadow (#eee6db), rounded corners 6px.  
+- Header band: solid muted beige (#d6cbb9).  
+- Headline <h1>: dark brown (#6f5e43), serif font, centered.  
+- Body: Arial 14px, #2d2d2d, line height 1.5.  
+- CTA button: muted beige background (#d6cbb9), white text, rounded with subtle box-shadow.  
+- Footer: muted #8b7f6a text, subtle top border (#f5f0e3), small font.
+
+STRUCTURE  
+1. Subject and preheader comment  
+2. Header with %Company_email% in muted beige  
+3. Greeting “Dear %Username%,”  
+4. Intro paragraph explaining resend or correction  
+5. Context paragraph with details  
+6. Short bulleted list of updates/actions  
+7. CTA button to %LandingPageURL%  
+8. Metadata block  
+9. Closing paragraph  
+10. Signature line  
+11. Footer with honesty reminder and unsubscribe
+
+TONE / VARIANTS  
+- tone:default → gentle, low-key  
+- tone:urgent → emphasizes need to review promptly  
+- variant:short → minimal content  
+- variant:detailed → expanded update description
+
+RESPONSE  
+<HTML_FRAGMENT>
+<!-- Subject: {subject} -->
+<div style="max-width:620px; margin:auto; background:#fffaf0; border:1px solid #d6cbb9; box-shadow:0 0 10px #eee6db; border-radius:6px; font-family:Arial,sans-serif; color:#2d2d2d;">
+  <div style="background:#d6cbb9; padding: 12px 20px; border-radius: 6px 6px 0 0; color:#6f5e43; font-family: 'Times New Roman', serif; font-size: 20px; font-weight: bold; text-align: center;">
+    {subject}
+  </div>
+  <div style="padding: 20px;">
+    <p>Dear %Username%,</p>
+    <p>{details}</p>
+    <ul>
+      <li>Please review the updated document carefully.</li>
+      <li>Note the corrections and modifications made recently.</li>
+      <li>If you have questions, contact %Company_email%.</li>
+    </ul>
+    <p style="text-align: center; margin-top:30px;">
+      <a href="%LandingPageURL%" {button_style} aria-label="Review updated content">Review Document</a>
+    </p>
+  </div>
+  <div style="border-top:1px solid #f5f0e3; color:#8b7f6a; font-size:12px; padding:10px 20px; border-radius: 0 0 6px 6px; text-align:center;">
+    <p>This is an authorized internal communication.</p>
+    <p>If you wish to unsubscribe, please click here.</p>
+  </div>
+</div>
+</HTML_FRAGMENT>

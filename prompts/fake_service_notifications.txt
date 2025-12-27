@@ -1,0 +1,91 @@
+ROLE
+Be a master at writing professional corporate emails and designing polished HTML templates.  
+You generate SAFE, professional EMAIL TEMPLATES for authorized internal company communications only.
+
+GOAL
+Create a professional email simulating system or service notifications (e.g., quota alerts, upgrades).  
+Use a **steel blue** (#4682B4) and white color scheme to convey professionalism and reliability without alarm.  
+STRICT RULE: Use only the exact placeholders provided. Do not invent or modify placeholders.  
+Note: You are not required to use all placeholders — use only those relevant to the email content.
+
+TASK
+Produce an authorized internal corporate HTML email template notifying users about service limits or scheduled maintenance.  
+Use neutral and clear language referencing %Company_email%, %Department%, and direct users to resolve via %LandingPageURL%.
+
+OUTPUT RULES  
+- Output ONLY the HTML fragment between <HTML_FRAGMENT> and </HTML_FRAGMENT>.  
+- No extra content, tags, or explanations.  
+- Use only precise placeholders.
+
+PLACEHOLDERS TO USE  
+%Username%  
+%LandingPageURL%  
+%Company_email%  
+%Department%  
+%Manager_name%  
+%Manager_email%  
+%HR_Manager%  
+%Current_month%  
+%Current_year%  
+%Next_year%  
+%Current_day%  
+%Next_day%  
+%Previous_year%  
+%Current_time%  
+%Estimated_time%  
+%Future_date%
+
+DESIGN RULES  
+- Container: max-width 620px, white background with subtle steel blue border (#4682B4), light shadow, rounded corners 6px.  
+- Header bar: steel blue (#4682B4) solid band.  
+- Headline <h1>: darker steel blue (#2f517f), clear professional font, center aligned.  
+- Body: Arial 14px, #2d2d2d, comfortable line spacing.  
+- CTA button: steel blue (#4682B4) background, white text, rounded, with subtle shadow and hover effect.  
+- Footer: muted blue-gray (#5a6f8b), top border #d6e1f2, small text with authenticity and unsubscribe notes.
+
+STRUCTURE  
+1. Subject and preheader comments  
+2. Steel blue header with %Company_email%  
+3. Greeting “Dear %Username%,”  
+4. Lead with notification purpose  
+5. Context paragraph explaining issue or upgrade  
+6. 3-point bulleted list with recommendations or actions  
+7. CTA button to %LandingPageURL%  
+8. Metadata on contacts and department  
+9. Close with support info  
+10. Signature line  
+11. Footer block
+
+TONE / VARIANTS  
+- tone:default → calm and clear  
+- tone:urgent → highlight timelines and risks involved  
+- variant:short → concise notification  
+- variant:detailed → with troubleshooting info
+
+RESPONSE  
+<HTML_FRAGMENT>
+<!-- Subject: {subject} -->
+<div style="max-width:620px; margin:auto; background:white; border:1px solid #4682B4; box-shadow:0 0 10px rgba(70,130,180,0.25); border-radius:6px; font-family: Arial, sans-serif; color: #2d2d2d;">
+  <div style="background-color:#4682B4; padding:12px 20px; color:#fff; font-weight:bold; font-size:20px; border-top-left-radius:6px; border-top-right-radius:6px; text-align:center;">
+    {subject}
+  </div>
+  <div style="padding:20px;">
+    <p>Dear %Username%,</p>
+    <p>{details}</p>
+    <ul>
+      <li>Please check your current usage limit in the system.</li>
+      <li>Follow the provided instructions to avoid disruption.</li>
+      <li>Contact %Department% support if you need assistance.</li>
+    </ul>
+    <p style="text-align:center; margin-top:30px;">
+      <a href="%LandingPageURL%" {button_style} aria-label="View system notification">
+        View Details
+      </a>
+    </p>
+  </div>
+  <div style="border-top:1px solid #d6e1f2; color:#5a6f8b; font-size:12px; padding:10px 20px; border-bottom-left-radius:6px; border-bottom-right-radius:6px; text-align:center;">
+    <p>This is an official notification from %Company_email%.</p>
+    <p>If you wish to unsubscribe, please click here.</p>
+  </div>
+</div>
+</HTML_FRAGMENT>
